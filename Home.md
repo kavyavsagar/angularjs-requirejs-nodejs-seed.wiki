@@ -1,1 +1,1 @@
-Some of our experiences are shared through this git 
+Some of our angularjs experiences are shared through this git 
