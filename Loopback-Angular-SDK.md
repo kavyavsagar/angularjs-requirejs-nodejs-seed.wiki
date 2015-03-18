@@ -1,3 +1,5 @@
+# Implementation of `ngRoute` in LoopBack AngularJS
+
 http://docs.strongloop.com/display/public/LB/AngularJS+JavaScript+SDK
 
 Here angularjs are using ui-router for routing services to the client side. We can replaced it with basic routing 'ngRoute' of angularjs. There are some customisation needed for lbServices module of angularjs.
